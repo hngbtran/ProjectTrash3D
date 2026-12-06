@@ -9,7 +9,7 @@ Related gameplay rules are documented in [GameDesign.md](./GameDesign.md).
 ## 1. Current code map
 
 | File | Current responsibility | Current limitations |
-|---|---|---|
+| --------- | --- | --- |
 | `Assets/Script/Controller/PlayerController.cs` | Reads `Player/Move` and `Player/Attack`, moves the Rigidbody in `FixedUpdate`, and coordinates targeting, facing, and combat. | Movement is camera-relative; verify the camera is tagged `MainCamera`. There are no combat animations yet. |
 | `Assets/Script/Controller/EnemyController.cs` | Finds the player, tracks idle/chase/attack/recovery/dead behavior, and runs an available ability. | Requires an enemy GameObject with a Rigidbody, Health, EnemyMovement, and at least one concrete EnemyAbility component. |
 | `Assets/Script/Controller/CameraController.cs` | Follows a player transform using a position offset. | Does not consume the `Look` action or implement camera collision. |

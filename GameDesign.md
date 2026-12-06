@@ -70,16 +70,16 @@ Các hệ thống bắt buộc:
 
 ## 4. Điều khiển
 
-| Hành động | Keyboard/Mouse | Gamepad |
-|---|---|---|
-| Di chuyển | WASD/Arrow | Left stick |
-| Nhìn mục tiêu | Mouse | Right stick |
-| Tấn công cơ bản | Chuột trái | Right trigger |
-| Tương tác nhặt đồ | E | X/North |
-| Né | Space | B/East |
-| Khiên/phản | Chuột phải | Left trigger |
-| Sprint | Shift | Left stick nhấn |
-| Pause | Esc | Menu |
+| Hành động            | Keyboard/Mouse | Gamepad          |
+| ----------------------- | -------------- | ---------------- |
+| Di chuyển              | WASD/Arrow     | Left stick       |
+| Nhìn mục tiêu        | Mouse          | Right stick      |
+| Tấn công cơ bản     | Chuột trái   | Right trigger    |
+| Tương tác nhặt đồ | E              | X/North          |
+| Né                     | Space          | B/East           |
+| Khiên/phản            | Chuột phải   | Left trigger     |
+| Sprint                  | Shift          | Left stick nhấn |
+| Pause                   | Esc            | Menu             |
 
 Việc hỗ trợ gamepad có binding sẵn trong Input System; gameplay không được hard-code phím.
 
