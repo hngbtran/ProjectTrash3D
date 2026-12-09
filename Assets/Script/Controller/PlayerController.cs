@@ -18,6 +18,14 @@ public class PlayerController : MonoBehaviour
     private Vector2 _moveInput;
     private Vector3 _moveDirection;
 
+    //* State variables for animation
+    private bool _isWalking;
+    private bool _isJumping;
+    private bool _isIdle;
+    private bool _isAttacking;
+    private bool _isDead;
+    private bool _isTakingDamage;
+
     private void Awake()
     {
         _rb = GetComponent<Rigidbody>();
